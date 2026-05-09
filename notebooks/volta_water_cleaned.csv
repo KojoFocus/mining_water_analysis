@@ -1,0 +1,49 @@
+sample_id,site,site_description,month,week,pH,turbidity_NTU,lead_ppb,arsenic_ppb,dissolved_oxygen,iron_ppb,manganese_ppb,nitrate_ppm,temperature_C,conductivity_uS,field_notes
+S001,Site_A,Upstream — 2km north of mine,January,1,6.8,4.2,8.1,5.2,7.8,120,45,4.2,24.1,310,Clear conditions
+S002,Site_A,Upstream — 2km north of mine,January,2,6.9,4.8,8.4,5.6,7.6,125,48,4.1,24.3,315,Slight discolouration
+S003,Site_A,Upstream — 2km north of mine,February,1,6.9,5.1,9.4,6.1,7.5,131,51,4.4,25.2,318,Clear conditions
+S004,Site_A,Upstream — 2km north of mine,February,2,7.0,4.9,9.0,5.9,7.7,128,49,4.3,25.0,312,Clear conditions
+S005,Site_A,Upstream — 2km north of mine,March,1,7.1,3.8,7.2,4.8,8.1,115,42,4.0,23.8,305,After rainfall
+S006,Site_A,Upstream — 2km north of mine,March,2,7.0,4.1,7.8,5.0,7.9,118,44,4.1,23.9,308,Clear conditions
+S007,Site_A,Upstream — 2km north of mine,April,1,7.0,4.5,11.3,7.4,7.6,142,56,4.6,26.1,325,Elevated readings noted
+S008,Site_A,Upstream — 2km north of mine,April,2,6.9,4.7,10.8,7.1,7.5,138,54,4.5,26.3,322,Elevated readings noted
+S009,Site_B,Village well — 500m from mine,January,1,7.2,2.1,3.2,2.1,8.9,65,22,2.8,22.4,280,Clean appearance
+S010,Site_B,Village well — 500m from mine,January,2,7.3,2.3,3.0,2.0,9.0,62,21,2.7,22.6,275,Clean appearance
+S011,Site_B,Village well — 500m from mine,February,1,7.3,2.4,2.8,1.9,9.1,60,20,2.6,23.1,272,Clean appearance
+S012,Site_B,Village well — 500m from mine,February,2,7.2,2.2,3.1,2.2,8.9,63,22,2.8,23.0,278,Clean appearance
+S013,Site_B,Village well — 500m from mine,March,1,7.4,2.414285714285714,3.1,2.3,8.8,64,21,2.7,22.8,274,Turbidity meter fault
+S014,Site_B,Village well — 500m from mine,March,2,7.3,2.5,2.9,2.1,8.9,61,20,2.6,22.7,271,Clean appearance
+S015,Site_B,Village well — 500m from mine,April,1,7.2,2.6,4.1,2.7,8.7,70,25,3.0,24.2,285,Slight increase noted
+S016,Site_B,Village well — 500m from mine,April,2,7.1,2.8,4.4,2.9,8.6,73,27,3.1,24.4,288,Slight increase noted
+S017,Site_C,Mine discharge point — direct,January,1,6.5,12.4,18.9,12.3,6.2,380,145,8.9,27.8,620,Heavy discolouration
+S018,Site_C,Mine discharge point — direct,January,2,6.4,13.1,19.8,13.1,6.0,395,151,9.2,28.0,635,Heavy discolouration
+S019,Site_C,Mine discharge point — direct,February,1,6.3,15.2,22.1,15.8,5.9,421,162,9.8,28.9,658,Orange sediment visible
+S020,Site_C,Mine discharge point — direct,February,2,6.2,15.8,23.0,16.4,5.7,435,168,10.1,29.1,671,Orange sediment visible
+S021,Site_C,Mine discharge point — direct,March,1,6.4,15.428571428571429,19.7,13.1,6.1,388,149,9.1,27.9,628,Equipment partial failure
+S022,Site_C,Mine discharge point — direct,March,2,6.3,14.2,20.4,13.8,6.0,401,154,9.4,28.1,641,Heavy discolouration
+S023,Site_C,Mine discharge point — direct,April,1,6.2,18.1,24.3,16.9,5.7,458,178,10.8,29.8,695,Worst reading to date
+S024,Site_C,Mine discharge point — direct,April,2,6.1,19.2,25.8,17.9,5.5,481,188,11.2,30.1,712,Worst reading to date
+S025,Site_D,Control site — 15km from mine,January,1,7.8,1.2,1.4,0.8,9.8,28,8,1.2,21.2,245,Reference site clean
+S026,Site_D,Control site — 15km from mine,January,2,7.9,1.1,1.3,0.7,9.9,26,7,1.1,21.0,242,Reference site clean
+S027,Site_D,Control site — 15km from mine,February,1,7.9,1.1,1.2,0.9,9.9,25,7,1.0,21.8,240,Reference site clean
+S028,Site_D,Control site — 15km from mine,February,2,7.8,1.3,1.4,0.8,9.8,27,8,1.2,21.9,244,Reference site clean
+S029,Site_D,Control site — 15km from mine,March,1,7.7,1.4,1.6,1.1,9.7,29,9,1.3,21.1,248,Reference site clean
+S030,Site_D,Control site — 15km from mine,March,2,7.8,1.2,1.5,1.0,9.8,28,8,1.2,21.3,246,Reference site clean
+S031,Site_D,Control site — 15km from mine,April,1,7.8,1.3,1.8,1.0,9.8,30,9,1.4,22.4,250,Reference site clean
+S032,Site_D,Control site — 15km from mine,April,2,7.9,1.1,1.7,0.9,9.9,29,8,1.3,22.2,248,Reference site clean
+S033,Site_E,Downstream river — 1km from mine,January,1,6.7,8.9,14.2,9.8,6.8,245,92,6.8,26.4,498,Visible contamination
+S034,Site_E,Downstream river — 1km from mine,January,2,6.6,9.2,14.8,10.2,6.6,252,95,7.0,26.6,505,Visible contamination
+S035,Site_E,Downstream river — 1km from mine,February,1,6.6,9.4,16.8,11.2,6.5,271,103,7.4,27.5,521,Brownish colour
+S036,Site_E,Downstream river — 1km from mine,February,2,6.5,9.8,17.4,11.8,6.3,280,108,7.7,27.8,532,Brownish colour
+S037,Site_E,Downstream river — 1km from mine,March,1,6.8,7.8,13.1,8.9,7.0,231,87,6.4,25.9,485,After rainfall — diluted
+S038,Site_E,Downstream river — 1km from mine,March,2,6.7,8.1,13.8,9.2,6.9,238,90,6.6,26.1,491,After rainfall — diluted
+S039,Site_E,Downstream river — 1km from mine,April,1,6.614285714285714,10.2,17.9,12.4,6.3,289,112,7.9,28.4,545,pH probe battery dead
+S040,Site_E,Downstream river — 1km from mine,April,2,6.4,10.8,18.6,13.0,6.1,298,116,8.2,28.7,558,Visible contamination
+S041,Site_F,Community borehole — 3km from mine,January,1,7.5,3.1,5.2,3.4,8.4,95,35,3.2,23.2,335,Normal appearance
+S042,Site_F,Community borehole — 3km from mine,January,2,7.6,3.0,5.0,3.2,8.5,92,34,3.1,23.0,331,Normal appearance
+S043,Site_F,Community borehole — 3km from mine,February,1,7.6,3.4,4.8,3.1,8.6,89,32,3.0,23.8,328,Normal appearance
+S044,Site_F,Community borehole — 3km from mine,February,2,7.5,3.2,5.1,3.3,8.5,91,33,3.1,23.9,332,Normal appearance
+S045,Site_F,Community borehole — 3km from mine,March,1,7.4,2.9,5.6,3.8,8.3,98,37,3.4,23.1,340,Slight increase
+S046,Site_F,Community borehole — 3km from mine,March,2,7.5,3.1,5.4,3.6,8.4,96,36,3.3,23.3,337,Slight increase
+S047,Site_F,Community borehole — 3km from mine,April,1,7.5,3.6,6.1,4.2,8.2,105,40,3.7,24.5,348,Normal appearance
+S048,Site_F,Community borehole — 3km from mine,April,2,7.4,3.8,6.4,4.4,8.1,108,42,3.8,24.7,352,Normal appearance
